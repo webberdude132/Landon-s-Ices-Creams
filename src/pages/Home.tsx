@@ -14,6 +14,7 @@ export default function Home() {
             src="https://images.unsplash.com/photo-1572314493208-49033629e469?q=80&w=2000&auto=format&fit=crop"
             alt="Delicious Ice Cream"
             className="w-full h-full object-cover brightness-[0.7] transform scale-105"
+            referrerPolicy="no-referrer"
           />
           <div className="absolute inset-0 bg-linear-to-b from-chocolate/40 via-transparent to-cream"></div>
         </div>
@@ -31,7 +32,7 @@ export default function Home() {
               Southern Maryland's <br />
               <span className="italic text-caramel">Favorite Scoop</span>
             </h1>
-            <p className="text-lg md:text-xl text-vanilla max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+            <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
               Crafted in small batches with premium ingredients, bold flavors, and hometown heart.
               Since 2019, we've been serving happiness, one scoop at a time.
             </p>
@@ -131,6 +132,7 @@ export default function Home() {
                   src={flavor.image}
                   alt={flavor.name}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-chocolate/80 via-transparent to-transparent flex flex-col justify-end p-8 md:p-12">
                    <span className="bg-vanilla text-chocolate text-[10px] uppercase font-bold px-3 py-1 rounded-full w-fit mb-4">
@@ -153,6 +155,7 @@ export default function Home() {
                  src="https://images.unsplash.com/photo-1505394033323-4246bd44d4d5?q=80&w=1000&auto=format&fit=crop"
                  alt="Spring Flavors"
                  className="rounded-3xl shadow-2xl transform -rotate-1"
+                 referrerPolicy="no-referrer"
                />
             </div>
             <div className="space-y-8 order-1 lg:order-2">

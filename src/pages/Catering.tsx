@@ -23,6 +23,7 @@ export default function Catering() {
                  src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?q=80&w=1000&auto=format&fit=crop"
                  alt="Catering Event"
                  className="rounded-[3rem] shadow-2xl relative z-10"
+                 referrerPolicy="no-referrer"
                />
                <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-caramel rounded-[3rem] -z-0 opacity-20 rotate-12" />
             </div>

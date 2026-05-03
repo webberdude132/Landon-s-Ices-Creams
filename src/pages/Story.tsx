@@ -12,6 +12,7 @@ export default function Story() {
              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=2000&auto=format&fit=crop"
              alt="Landon's Story"
              className="w-full h-full object-cover brightness-50"
+             referrerPolicy="no-referrer"
           />
           <div className="absolute inset-0 bg-chocolate/30" />
         </div>
@@ -43,6 +44,7 @@ export default function Story() {
                  src="https://images.unsplash.com/photo-1590189182193-1fd44f2b4048?q=80&w=1000&auto=format&fit=crop"
                  alt="Homemade process"
                  className="rounded-3xl shadow-xl"
+                 referrerPolicy="no-referrer"
                />
                <div className="space-y-6 flex flex-col justify-center">
                   <h3 className="text-3xl font-serif italic">From Our Kitchen to Yours</h3>
@@ -112,10 +114,10 @@ export default function Story() {
                </div>
             </div>
             <div className="grid grid-cols-2 gap-4">
-               <img src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?q=80&w=600&fit=crop" alt="Community" className="rounded-2xl aspect-square object-cover mt-8" />
-               <img src="https://images.unsplash.com/photo-1549419165-2bc8527a421b?q=80&w=600&fit=crop" alt="Staff" className="rounded-2xl aspect-square object-cover" />
-               <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&fit=crop" alt="Kids" className="rounded-2xl aspect-square object-cover mt-8" />
-               <img src="https://images.unsplash.com/photo-1590189182193-1fd44f2b4048?q=80&w=600&fit=crop" alt="Ice cream" className="rounded-2xl aspect-square object-cover" />
+               <img src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?q=80&w=600&fit=crop" alt="Community" className="rounded-2xl aspect-square object-cover mt-8" referrerPolicy="no-referrer" />
+               <img src="https://images.unsplash.com/photo-1549419165-2bc8527a421b?q=80&w=600&fit=crop" alt="Staff" className="rounded-2xl aspect-square object-cover" referrerPolicy="no-referrer" />
+               <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&fit=crop" alt="Kids" className="rounded-2xl aspect-square object-cover mt-8" referrerPolicy="no-referrer" />
+               <img src="https://images.unsplash.com/photo-1590189182193-1fd44f2b4048?q=80&w=600&fit=crop" alt="Ice cream" className="rounded-2xl aspect-square object-cover" referrerPolicy="no-referrer" />
             </div>
          </div>
       </section>

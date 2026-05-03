@@ -82,6 +82,7 @@ export default function Contact() {
                     src="https://images.unsplash.com/photo-1549419165-2bc8527a421b?q=80&w=1200"
                     alt="Map representation"
                     className="w-full h-full object-cover filter saturate-50 brightness-90 group-hover:scale-105 transition-transform duration-1000"
+                    referrerPolicy="no-referrer"
                  />
                  <div className="absolute inset-0 bg-chocolate/20 flex items-center justify-center">
                     <div className="bg-white/90 backdrop-blur-md p-8 rounded-3xl shadow-2xl text-center max-w-xs">

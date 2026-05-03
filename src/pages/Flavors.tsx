@@ -72,6 +72,7 @@ export default function Flavors() {
                     src={flavor.image}
                     alt={flavor.name}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    referrerPolicy="no-referrer"
                   />
                   {flavor.isFavorite && (
                     <div className="absolute top-4 right-4 bg-gold text-chocolate px-3 py-1 rounded-full flex items-center gap-1 text-[10px] uppercase font-black shadow-lg">

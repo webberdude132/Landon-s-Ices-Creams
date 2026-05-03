@@ -42,6 +42,7 @@ export default function Gallery() {
                 src={img}
                 alt={`Landon's Gallery ${i}`}
                 className="w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-chocolate/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                  <span className="text-white text-xs font-bold tracking-widest uppercase border border-white/40 px-6 py-2 rounded-full backdrop-blur-sm">
