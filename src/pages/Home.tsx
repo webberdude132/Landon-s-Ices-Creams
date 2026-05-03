@@ -29,9 +29,9 @@ export default function Home() {
             </span>
             <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif leading-[0.85] mb-8 drop-shadow-2xl">
               Southern Maryland's <br />
-              <span className="italic text-vanilla">Favorite Scoop</span>
+              <span className="italic text-caramel">Favorite Scoop</span>
             </h1>
-            <p className="text-lg md:text-xl text-vanilla/90 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+            <p className="text-lg md:text-xl text-vanilla max-w-2xl mx-auto mb-10 font-light leading-relaxed">
               Crafted in small batches with premium ingredients, bold flavors, and hometown heart.
               Since 2019, we've been serving happiness, one scoop at a time.
             </p>
